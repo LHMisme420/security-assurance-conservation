@@ -1,4 +1,4 @@
-# security-assurance-conservation
+
 # Security Assurance Conservation (SAC)
 
 ### Can security evidence remain 100% intact while the conclusions drawn from it become false?
