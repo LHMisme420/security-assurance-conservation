@@ -137,7 +137,9 @@ Reviewers should not introduce assumptions or infer authority, effectiveness, id
 2. Select your preferred participation option.
 3. Open a GitHub issue indicating your interest.
 4. Complete your assessment independently.
-5. Arrange private submission with the research maintainer.
+5. Contact **lhmisme@protonmail.com** to agree private submission terms before sending completed assessments.
+
+Use subject `SAC Independent Review`. See [submission instructions](SUBMISSION.md), [research status](RESEARCH-STATUS.md), and [licensing](LICENSE.md).
 
 [Open a participation issue](https://github.com/LHMisme420/security-assurance-conservation/issues/new)
 
