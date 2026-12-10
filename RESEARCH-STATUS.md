@@ -6,4 +6,4 @@ Before confirmatory evaluation: independent human review; frozen ground truth; j
 
 The corpus lacks explicit conflicting reference labels and retention annotations. Native OSCAL/SACM mappings and external baseline verification remain incomplete. No comparative superiority or confirmed scientific novelty is claimed. Publish negative and inconclusive outcomes as well as positive ones.
 
-Public methodology criticism is welcome now. Independent annotation begins only after submission arrangements are agreed. No license has been selected; public visibility alone does not grant a reuse license.
+Public methodology criticism is welcome now. Independent annotation begins only after submission arrangements are agreed. Original software is MIT licensed and original research materials are CC BY 4.0; see [LICENSE.md](LICENSE.md). Reviewer submissions are excluded unless separately licensed.
